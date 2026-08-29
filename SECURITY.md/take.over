@@ -1,0 +1,12 @@
+index.html                    # simple "Hello World" HTML page (entry)
+public/                       # published assets: images and Android App Bundles (binary artifacts)
+  1781299871691477637647.aab
+  3229194981691483558876.aab
+  7560871671691472066386.aab  # large Android App Bundle files (~11–12 MB each)
+  361786551691476485172.png
+  3898372651691471375739.jpg
+  5039968881691471163949.png
+  5423482361691480975368.png
+  5529806881691481549849.png
+  580426671691476928351.jpg   # larger image (~560 KB)
+  7862857971691480999464.png
